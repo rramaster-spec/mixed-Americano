@@ -1,0 +1,1 @@
+module.exports = { content: ['./src/**/*.jsx'], theme: { extend: { colors: { ink: '#0B1117', card: '#131C26', lime: '#B8F83B', line: 'rgba(255,255,255,0.08)' }, fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] } } } };

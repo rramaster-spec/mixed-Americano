@@ -1,0 +1,16 @@
+{
+  "name": "Mixed Americano",
+  "short_name": "Americano",
+  "description": "Courtside scoring for a 16-player Mixed Americano padel tournament.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0B1117",
+  "theme_color": "#0B1117",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,12 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html, body { background: #0B1117; color: #fff; }
+body { font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+.tnum { font-variant-numeric: tabular-nums; }
+.no-bar { scrollbar-width: none; } .no-bar::-webkit-scrollbar { display: none; }
+.field { width: 100%; background: #0B1117; border: 1px solid rgba(255,255,255,0.08); border-radius: 0.75rem; padding: 0 0.75rem; height: 2.75rem; color: #fff; outline: none; font-size: 16px; }
+.field:focus { border-color: rgba(184,248,59,0.55); box-shadow: 0 0 0 3px rgba(184,248,59,0.12); }
+textarea.field { height: auto; }
+select.field option, select.field optgroup { background: #131C26; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid #B8F83B; outline-offset: 2px; }
+@media (min-width: 768px) { .device { border: 1px solid rgba(255,255,255,0.1); border-radius: 2.25rem; box-shadow: 0 0 0 8px #070B0F, 0 0 0 9px rgba(255,255,255,0.06), 0 40px 80px -20px rgba(0,0,0,.8); overflow: clip; } body { background: radial-gradient(1200px 600px at 50% -10%, #142030, #0B1117); } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
